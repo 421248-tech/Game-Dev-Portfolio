@@ -1,6 +1,6 @@
 # Connor's Game Dev Portfolio 2027
 
-##Term 1 projects
+## Term 1 projects
 
 ### OOP SpaceGame
 
@@ -62,3 +62,8 @@ Asset credits:
 
 ## Next Development Task
 [Name one specific behavior you will build or fix next.]
+
+
+### The Labyrinth MazeGame
+
+
