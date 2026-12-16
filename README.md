@@ -1,6 +1,6 @@
 # Connor's Game Dev Portfolio 2027
 
-## Term 1 projects
+# Term 1 projects
 
 ### OOP SpaceGame
 
@@ -63,7 +63,11 @@ Asset credits:
 ## Next Development Task
 [Name one specific behavior you will build or fix next.]
 
+# Term 2 Projects
 
-### The Labyrinth MazeGame
+
+## The Labyrinth MazeGame
+### Its a maze game designed to lead you through 3 levels filled with snakes and health potions, once you navigate through all 3 levels, you end Up in a boss fight. Beat the boss, win the game.
 
 
+<img width="1063" height="700" alt="Screenshot 2026-12-16 at 11 44 17 AM" src="https://github.com/user-attachments/assets/cb6daa64-2d46-46b8-bc66-ee01b4b81630" />
